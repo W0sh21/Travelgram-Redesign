@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Travelgram — Isabela Torres</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════
+       NAVBAR
+  ═══════════════════════════════════════ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner container">
+
+      <a href="#" class="nav-logo" aria-label="Travelgram Home">
+        <img src="assets/Logo.svg" alt="Travelgram" class="logo-img">
+      </a>
+
+      <!-- Desktop Menu -->
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#" class="nav-link">Explorar</a></li>
+        <li><a href="#" class="nav-link">Minhas Viagens</a></li>
+        <li>
+          <a href="#" class="nav-search" aria-label="Buscar">
+            <img src="assets/MagnifyingGlass.svg" alt="Buscar" width="20" height="20">
+          </a>
+        </li>
+        <li>
+          <a href="#" class="nav-avatar" aria-label="Perfil">
+            <img src="assets/Profile pic.png" alt="Isabela Torres">
+          </a>
+        </li>
+      </ul>
+
+      <!-- Hamburger Button (Mobile) -->
+      <button class="hamburger" id="hamburger" aria-label="Abrir menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+      <ul class="mobile-nav-links">
+        <li><a href="#" class="mobile-link">Explorar</a></li>
+        <li><a href="#" class="mobile-link">Minhas Viagens</a></li>
+        <li><a href="#" class="mobile-link">Buscar</a></li>
+        <li class="mobile-profile-item">
+          <img src="assets/Profile pic.png" alt="Isabela Torres">
+          <span>Isabela Torres</span>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Overlay for mobile drawer -->
+  <div class="overlay" id="overlay"></div>
+
+  <!-- ═══════════════════════════════════════
+       PROFILE HEADER
+  ═══════════════════════════════════════ -->
+  <header class="profile-header">
+    <div class="profile-backdrop"></div>
+    <div class="container profile-inner">
+
+      <div class="profile-avatar-wrap">
+        <img src="assets/Profile pic.png" alt="Isabela Torres" class="profile-avatar">
+        <div class="avatar-ring"></div>
+      </div>
+
+      <div class="profile-info">
+        <h1 class="profile-name">Isabela Torres</h1>
+        <p class="profile-bio">
+          Amante de viagens, cultura e gastronomia. 🌍✈️<br>
+          Explorando cantinhos fascinantes do planeta a partir de São Paulo. 🏙️📸
+        </p>
+
+        <ul class="profile-stats">
+          <li class="stat">
+            <img src="assets/MapPin.svg" alt="" aria-hidden="true" width="18">
+            <span>São Paulo, Brasil</span>
+          </li>
+          <li class="stat">
+            <img src="assets/AirplaneTilt.svg" alt="" aria-hidden="true" width="18">
+            <span><strong>37</strong> países</span>
+          </li>
+          <li class="stat">
+            <img src="assets/Image.svg" alt="" aria-hidden="true" width="18">
+            <span><strong>240</strong> fotos</span>
+          </li>
+        </ul>
+
+        <div class="profile-actions">
+          <button class="btn btn-primary">Seguir</button>
+          <button class="btn btn-ghost">Mensagem</button>
+        </div>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- ═══════════════════════════════════════
+       FEED TABS
+  ═══════════════════════════════════════ -->
+  <div class="feed-tabs container">
+    <button class="tab active">Publicações</button>
+    <button class="tab">Roteiros</button>
+    <button class="tab">Favoritos</button>
+  </div>
+
+  <!-- ═══════════════════════════════════════
+       PHOTO FEED
+  ═══════════════════════════════════════ -->
+  <main class="feed container" id="feed">
+    <div class="feed-grid">
+      <div class="feed-item"><img src="assets/Image 01.png" alt="Viagem 1" loading="lazy"><div class="feed-overlay"><img src="assets/MapPin.svg" alt="" width="14"> Santorini</div></div>
+      <div class="feed-item"><img src="assets/Image 02.png" alt="Viagem 2" loading="lazy"><div class="feed-overlay"><img src="assets/MapPin.svg" alt="" width="14"> Bali</div></div>
+      <div class="feed-item"><img src="assets/Image 03.png" alt="Viagem 3" loading="lazy"><div class="feed-overlay"><img src="assets/MapPin.svg" alt="" width="14"> Marrocos</div></div>
+      <div class="feed-item"><img src="assets/Image 04.png" alt="Viagem 4" loading="lazy"><div class="feed-overlay"><img src="assets/MapPin.svg" alt="" width="14"> Tóquio</div></div>
+      <div class="feed-item"><img src="assets/Image 05.png" alt="Viagem 5" loading="lazy"><div class="feed-overlay"><img src="assets/MapPin.svg" alt="" width="14"> Islândia</div></div>
+      <div class="feed-item"><img src="assets/Image 06.png" alt="Viagem 6" loading="lazy"><div class="feed-overlay"><img src="assets/MapPin.svg" alt="" width="14"> Patagônia</div></div>
+      <div class="feed-item"><img src="assets/Image 07.png" alt="Viagem 7" loading="lazy"><div class="feed-overlay"><img src="assets/MapPin.svg" alt="" width="14"> Amsterdã</div></div>
+      <div class="feed-item"><img src="assets/Image 08.png" alt="Viagem 8" loading="lazy"><div class="feed-overlay"><img src="assets/MapPin.svg" alt="" width="14"> Dubai</div></div>
+      <div class="feed-item"><img src="assets/Image 09.png" alt="Viagem 9" loading="lazy"><div class="feed-overlay"><img src="assets/MapPin.svg" alt="" width="14"> Maldivas</div></div>
+      <div class="feed-item"><img src="assets/Image 10.png" alt="Viagem 10" loading="lazy"><div class="feed-overlay"><img src="assets/MapPin.svg" alt="" width="14"> Nova York</div></div>
+      <div class="feed-item"><img src="assets/Image 11.png" alt="Viagem 11" loading="lazy"><div class="feed-overlay"><img src="assets/MapPin.svg" alt="" width="14"> Lisboa</div></div>
+      <div class="feed-item"><img src="assets/Image 12.png" alt="Viagem 12" loading="lazy"><div class="feed-overlay"><img src="assets/MapPin.svg" alt="" width="14"> Toscana</div></div>
+    </div>
+  </main>
+
+  <!-- ═══════════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════════ -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span class="footer-brand">Travelgram &copy; 2024</span>
+      <div class="footer-links">
+        <a href="#">Termos de uso</a>
+        <a href="#">Política de privacidade</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ═══════════════════════════════════════
+       BOTTOM NAV (Mobile Only)
+  ═══════════════════════════════════════ -->
+  <nav class="bottom-nav" aria-label="Navegação mobile">
+    <a href="#" class="bottom-nav-item active" aria-label="Home">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+    </a>
+    <a href="#" class="bottom-nav-item" aria-label="Explorar">
+      <img src="assets/MagnifyingGlass.svg" alt="" width="22">
+    </a>
+    <a href="#" class="bottom-nav-item" aria-label="Viagens">
+      <img src="assets/AirplaneTilt.svg" alt="" width="22">
+    </a>
+    <a href="#" class="bottom-nav-item" aria-label="Perfil">
+      <img src="assets/Profile pic.png" alt="Perfil" class="bottom-avatar">
+    </a>
+  </nav>
+
+  <script src="styles/script.js"></script>
+</body>
+</html>
